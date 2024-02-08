@@ -1,6 +1,5 @@
-Study Kasus: Fintech Lending Mobile Apps
+# Test Application Design
 
-Test Application Design
 PT.XYZ adalah sebuah perusahaan fintech yang ingin mengembangkan mobile apps mereka, dalam upaya menjangkau pengguna yang lebih luas mereka ingin mengembangkan aplikasi pinjaman online.
 
 Potential High Level User Story:
