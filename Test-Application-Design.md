@@ -4,49 +4,49 @@
 ### Tampilan Registrasi
 Ditampilan Registrasi user diharuskan mengisi form data diri yang terdiri dari:
 1. Nama Lengkap
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/nama%20lengkap.png
+#### ![Nama Lengkap](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/nama%20lengkap.png)
 2. Alamat KTP
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/alamat%20ktp.png
+#### ![Alamat KTP](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/alamat%20ktp.png)
 3. Alamat Domisili
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/alamat%20domisili.png
+#### ![Alamat Domisili](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/alamat%20domisili.png)
 4. Tempat Tanggal Lahir
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/tempat%20tanggal%20lahir.png
+#### ![Tempat Tanggal Lahir](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/tempat%20tanggal%20lahir.png)
 5. Pendidikan Terakhir
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/pendidikan%20terakhir.png
+#### ![Pendidikan Terakhir](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/pendidikan%20terakhir.png)
 6. Nama Kantor
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/nama%20kantor.png
+#### ![Nama Kantor](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/nama%20kantor.png)
 7. Alamat Kantor
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/alamat%20kantor.png
+#### ![Alamat Kantor](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/alamat%20kantor.png)
 8. Nomor Telepon Kantor
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/nama%20kantor.png
+#### ![Nomor Telepon Kantor](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/nomor%20telepon%20kantor.png)
 9. Jabatan
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/jabatan.png
+#### ![Jabatan](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/jabatan.png)
 10. Lama Bekerja(Dalam Tahun)
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/lama%20bekerja.png
+#### ![Lama Bekerja](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/lama%20bekerja.png)
 11. Status Karyawan(Kontrak/Tetap)
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/status%20karyawan.png
+#### ![Status Karyawan](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/status%20karyawan.png)
 12. Email
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/email.png
+#### ![Email](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/email.png)
 13. Nomor Telepon Pribadi
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/nomor%20telepon%20pribadi.png
+#### ![Nomor Telepon Pribadi](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/nomor%20telepon%20pribadi.png)
 14. Upload foto KTP
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/upload%20foto%20ktp.png
+#### ![Upload KTP](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/upload%20foto%20ktp.png)
 15. Upload Foto Selfie
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/upload%20foto%20selfie.png
+#### ![Upload Selfie](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/upload%20foto%20selfie.png)
 16. Kontak Darurat 1
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/kontak%20darurat%201.png
+#### ![Kontak Darurat 1](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/kontak%20darurat%201.png)
 17. Kontak Darurat 2
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/kontak%20darurat%202.png
+#### ![Kontak Darurat 2](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/kontak%20darurat%202.png)
 
 ## Layar Login
 Setelah pengguna mengisi seluruh form yang diminta, maka tampilan akan diarahkan ke layar login
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/tampilan%20login.png
+#### ![Layar Login](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/tampilan%20login.png)
 
 ## Dashboard Pengguna
 Setelah login, pengguna akan diarahkan ke dashboard pengguna
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/fintech%20dashboard.png
+#### ![Dashboard Pengguna](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/fintech%20dashboard.png)
 
 ## Tampilan Sisa Hutang dan Tagihan
 Jika pengguna tidak memiliki sisa hutang dan tagihan, maka akan diberikan tanda -(strip). Namun jika memiliki, maka akan ditampilkan.
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/sisa%20hutang%20dan%20tagihan(tanpa%20tagihan).png
-#### https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/sisa%20hutang%20dan%20tagihan.png
+#### ![Tanpa Tagihan](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/sisa%20hutang%20dan%20tagihan(tanpa%20tagihan).png)
+#### ![Dengan Tagihan](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/sisa%20hutang%20dan%20tagihan.png)
