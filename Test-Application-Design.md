@@ -50,3 +50,7 @@ Setelah login, pengguna akan diarahkan ke dashboard pengguna.
 Jika pengguna tidak memiliki sisa hutang dan tagihan, maka akan diberikan tanda -(strip). Namun jika memiliki, maka akan ditampilkan.
 #### ![Tanpa Tagihan](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/sisa%20hutang%20dan%20tagihan(tanpa%20tagihan).png)
 #### ![Dengan Tagihan](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/sisa%20hutang%20dan%20tagihan.png)
+
+## Screenflow Application
+Pengguna mengisi inputan form berupa:
+Nama, Alamat KTP, Alamat Domisili, Tempat Tanggal Lahir, Pendidikan Terakhir, Status Pernikahan, Nama Kantor, Alamat Kantor, Nomor Telepon Kantor, Jabatan, Lamanya Bekerja, Status Karyawan (Dropdown: Kontrak/Karyawan Tetap), Email, Nomor Telepon Pribadi, Upload Foto KTP, Kontak Darurat 1, Kontak Darurat 2.
