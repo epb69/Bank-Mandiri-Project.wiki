@@ -1,7 +1,7 @@
 # Main Componen Identification
 
 ## A. User Interface(UI)
-### a. Tampilan Registrasi
+## a. Tampilan Registrasi
 Ditampilan Registrasi user diharuskan mengisi form data diri yang terdiri dari:
 1. Nama Lengkap
 #### ![Nama Lengkap](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/nama%20lengkap.png)
