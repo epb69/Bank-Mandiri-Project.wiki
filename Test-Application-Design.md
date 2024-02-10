@@ -1,4 +1,135 @@
-# Main Componen Identification
+# A. Main Componen Identification
+
+## a. User Interface(UI):
+      1. Tampilan registrasi
+      2. Layar Login
+      3. Dashboard Pengguna
+      4. Tampilan sisa hutang dan tagihan
+      5. Formulir pengajuan pinjaman
+
+## b. Backend Services:
+      1. Layanan manajemen pengguna
+         a. Registrasi
+         b. Login
+         c. Logout
+      2. Layanan manajemen pinjaman
+         a. Informasi jumlah pinjaman
+         b. Tenor
+         c. Status
+      3. Layanan notifikasi
+         a. Pengiriman notifikasi melalui SMS dan email
+         b. Notifikasi terkait status pinjaman dan pembayaran
+      4. Layanan validasi dan pengolahan pinjaman
+         a. Pemrosesan pengajuan pinjaman
+         b. Informasi tentang jumlah pinjaman, tenor dan Status
+         c. Kalkulasi sisa hutang dan pembayaran perbulan
+         d. Pemberitahuan status pinjaman
+      5. Manajemen Dokumen
+         a. Pengelolaan dokumen seperti foto KTP dan foto selfie
+         b. Upload dan penyimpanan dokumen pengguna
+      6. Layanan Proses Pinjaman
+         a. Pemrosesan aplikasi pinjaman
+         b. Perhitungan kelayakan pinjaman
+         c. Penentuan status pinjaman
+
+## c. Database Service:
+      Terdapat 3 tabel yang akan dibuat yaitu:
+       1. Tabel pengguna
+          Tabel pengguna yang berisikan:
+          a. Nama Lengkap
+          b. Alamat KTP
+          c. Alamat Domisili
+          d. Tempat Tanggal Lahir
+          e. Pendidikan Terakhir
+          f. Status pernikahan
+          g. Nama Kantor
+          h. Alamat Kantor
+          i. Nomor Telepon Kantor
+          j. Jabatan
+          k. Lamanya bekerja(dalam tahun)
+          l. Status Karyawan(Karyawan Tetap/Karyawan Kontrak)
+          m. email
+          n. Nomor Telepon Pribadi
+          o. Upload foto KTP
+          p. Upload foto selfie
+          q. Kontak Darurat 1
+          r. Kontak Darurat 2
+       2. Tabel pinjaman
+          Tabel pinjaman dengan informsai jumlah, tenor, status, dan catatan lainnya.
+       3. Tabel notifikasi
+          Tabel notifikasi dengan informasi pemberitahuan kepada pengguna.
+       4. Tabel Dokumen
+          Tabel dokumen dengan informasi foto KTP dan foto selfie pengguna.
+
+ ## d. Integrasi Payment Gateway
+       Integrasi dengan gateway pembayaran untuk pembayaran pinjaman.
+
+ ## e. Servis Eksternal
+      1. Email Service
+         Pengiriman email pemberitahuan. Bisa menggunakan mailgun atau layanan lain yang serupa.
+      2. Servis SMS
+         Pengiriman pesan teks untuk pemberitahuan. Bisa menggunakan layalan SMS mailgun atau layanan lain yang serupa.
+      3. Payment Gateway
+         Proses pembayaran pinjaman melalui pihak ketiga.
+
+# B. Teknologi dan Alat
+     a. Frontend
+        1. React Native atau flutter untuk pengembangan aplikasi mobile.
+        2. Axios atau fetch untuk berkomunikasi dengan backend.
+
+     b. Backend
+        1. Node.js atau Django untuk pengembangan server.
+        2. Express atau Django REST framework untuk membuat API Restful.
+        3. MongoDB atau PostgreSQL sebagai database.
+  
+     c. Authentication
+        1. JSON Web Tokens(JWT) untuk autentikasi.
+   
+     d. Tools
+        1. Git
+        2. Docker untuk kontainerisasi aplikasi
+        3. Firebase Cloud Messaging(FCM) atau layanan notifikasi serupa lainya
+        4. Alat pemantauan seperti Sentry atau Crashlytics
+
+# Work Flow
+  ## a. Registrasi Pengguna
+     1. Pengguna mengisi formulir registrasi yang berisi:
+         a. Nama Lengkap
+         b. Alamat KTP
+         c. Alamat Domisili
+         d. Tempat Tanggal Lahir
+         e. Pendidikan Terakhir
+         f. Status pernikahan
+         g. Nama Kantor
+         h. Alamat Kantor
+         i. Nomor Telepon Kantor
+         j. Jabatan
+         k. Lamanya bekerja(dalam tahun)
+         l. Status Karyawan(Karyawan Tetap/Karyawan Kontrak)
+         m. email
+         n. Nomor Telepon Pribadi
+         o. Upload foto KTP
+         p. Upload foto selfie
+         q. Kontak Darurat 1
+         r. Kontak Darurat 2
+       System memvalidasi dan menyimpan informasi pengguna ke database.
+ ## b. Login Pengguna
+        Pengguna dengan memasukan email/nomor telepon dan password atau menggunakan biometric.
+ ## c. Dashboard Pengguna
+        Pengguna akan diarahkan ke dashboard pengguna dimana pengguna bisa melihat sisa hutang dan tagihan pada dashboard. Frontend mengirim permintaan ke backend untuk mendapatkan informasi tersebut.
+ ## d. Pengajuan Pinjaman
+         Pengguna mengisi formulir pengajuan pinjaman dengan jumlah dan tenor yang diinginkan. Jika proses peminjaman disetujui, pengguna diharuskan mengisi nomor rekening pribadi pengguna.
+ ## e. Proses Peminjaman
+          Peminjaman diproses oleh backend dan hasilnya dapat diterima atau ditolak. Parameter agar pengajuan diterima adalah pengguna diharuskan membayar peminjaman yang sebelumnya diajukan, setelah dilunasi pengguna baru bisa mengajukan pinjaman lagi.
+ ## f. Batas Peminjaman Aktif
+          Pengguna tidak dapat mengajukan pinjaman baru jika masih ada proses peminjaman yang belum selesai
+
+# Keamanan
+  ## a. Otentikasi dan Otorisasi
+        Pengguna harus login untuk mengakses fungsi tertentu.
+
+
+
 
 ## A. User Interface(UI)
 ## a. Tampilan Registrasi
