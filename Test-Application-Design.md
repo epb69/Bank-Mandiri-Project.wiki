@@ -279,7 +279,7 @@ sendNotification(userID: int, message: String): Response: Mengirim notifikasi ke
 2. Tenor
 
 ## Struktur Respon
-1. Success Response
+### 1. Success Response
 ![Respon sukses](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/sukses%20respon.png)
-2. Error Response
+### 2. Error Response
 ![Error respon](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/error%20respon.png)
