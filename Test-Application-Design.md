@@ -184,26 +184,26 @@ Jika pengguna tidak memiliki sisa hutang dan tagihan, maka akan diberikan tanda 
 #### ![Dengan Tagihan](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/sisa%20hutang%20dan%20tagihan.png)
 
 # F. Screenflow Application
-## a. Registrasi 
-   1. pengguna input:
-      a. Nama Lengkap
-      b. Alamat KTP
-      c. Alamat Domisili
-      d. Tempat Tanggal Lahir
-      e. Pendidikan Terakhir
-      f. Status Pernikahan
-      g. Nama Kantor
-      h. Alamat Kantor
-      i. Nomor Telepon Kantor
-      j. Jabatan
-      k. Lamanya Bekerja
-      l. Status Karyawan (Dropdown: Kontrak/Karyawan Tetap)
-      m. Email
-      n. Nomor Telepon Pribadi
-      o. Upload Foto KTP
-      p. Upload Foto Selfie
-      q. Kontak Darurat 1
-      r. Kontak Darurat 2
+## a. Registrasi
+Pengguna input:
+1. Nama Lengkap
+2. Alamat KTP
+3. Alamat Domisili
+4. Tempat Tanggal Lahir
+5. Pendidikan Terakhir
+6. Status Pernikahan
+7. Nama Kantor
+8. Alamat Kantor
+9. Nomor Telepon Kantor
+10. Jabatan
+11. Lamanya Bekerja
+12. Status Karyawan (Dropdown: Kontrak/Karyawan Tetap)
+13. Email
+14. Nomor Telepon Pribadi
+15. Upload Foto KTP
+16. Upload Foto Selfie
+17. Kontak Darurat 1
+18. Kontak Darurat 2
 ### b. Proses:
 Validasi input dan simpan ke database.
 ### c. Output:
@@ -231,4 +231,55 @@ Arahkan ke dashboard jika berhasil.
          c. Output:
             Notifikasi hasil pengajuan pinjaman(Diterima/Ditolak).
 
-# G. 
+# G. ERD
+![ERD](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/er%20diagram.png)
+## Relationship
+### 1. User - LoanApplication:
+One-to-Many (1 User - Many Loan Applications)
+
+### 2. LoanApplication - Payment:
+One-to-Many (1 Loan Application - Many Payments)
+
+### 3. User - Notification:
+One-to-Many (1 User - Many Notifications)
+
+# H. API Design
+## a. UserControler
+1. Methods
+registerUser(userData: UserData): Response: Mendaftarkan pengguna baru.
+getUserLoanStatus(userID: var): Response: Mendapatkan status peminjaman pengguna.
+applyForLoan(userID: var, loanData: LoanData): Response: Mengajukan peminjaman.
+## b. LoanController
+1. Methods
+processLoan(loanID: var): Response: Memproses peminjaman.
+## c. NotificationControler
+1. Methods
+sendNotification(userID: int, message: String): Response: Mengirim notifikasi ke pengguna.
+## d. Data Struktur
+### UserData:
+1. Nama
+2. Alamat KTP
+3. Alamat Domisili
+4. Tempat Tanggal Lahir
+5. Pendidikan Terakhir
+6. Status Pernikahan
+7. Nama Kantor
+8. Alamat Kantor
+9. Nomor Telepon Kantor
+10. Jabatan
+11. Lamanya Bekerja
+12. Status Karyawan
+13. Email
+14. Nomor Telepon Pribadi
+15. Upload Foto KTP
+16. Kontak Darurat 1
+17. Kontak Darurat 2
+### Loan Data
+1. Jumlah Pinjaman
+2. Tenor
+
+## Struktur Respon
+1. Success Response
+![Respon sukses](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/sukses%20respon.png)
+2. Error Response
+![Error respon](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/error%20respon.png)
