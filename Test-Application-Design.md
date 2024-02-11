@@ -324,3 +324,21 @@ sendNotification(userID: int, message: String): Response: Mengirim notifikasi ke
 ![kontak darurat 2](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/isi%20kontak%20darurat%202.png)
 ### 19. Tombol Daftar
 ![daftar](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/lama%20bekerja.png)
+
+## Login
+### 1. Login via password
+![login password](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/login%20via%20password.png)
+### 2. Login via Biometric
+![login biometric1](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/login%20biometric.png)
+### 3. Login via biometric
+![biometric](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/login%20biometric2.png)
+
+## Dashboard
+### 1. Tampilan Dashboard
+![Dashboard Pengguna](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/fintech%20dashboard.png)
+### 2. Ajukan Pinjaman
+![pengajuan](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/pengajuan%20pinjaman.png)
+### 3. Input bank dan rekening
+![input rekening](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/jenis%20bank%20dan%20input%20rekening.png)
+
+Jika pengajuan pinjaman ditolak, pengguna akan mendapatkan notifikasi melalui email dan sms. Jika pengajuan disetujui maka pengguna akan diarahkan untuk menginputkan nomor rekening dan bank yang digunakan, uang akan dikirim ke rekening yang sudah diisikan.
