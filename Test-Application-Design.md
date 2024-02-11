@@ -91,7 +91,7 @@
         3. Firebase Cloud Messaging(FCM) atau layanan notifikasi serupa lainya
         4. Alat pemantauan seperti Sentry atau Crashlytics
 
-# Work Flow
+# C. Work Flow
   ## a. Registrasi Pengguna
      1. Pengguna mengisi formulir registrasi yang berisi:
          a. Nama Lengkap
@@ -124,16 +124,16 @@
  ## f. Batas Peminjaman Aktif
           Pengguna tidak dapat mengajukan pinjaman baru jika masih ada proses peminjaman yang belum selesai
 
-# Keamanan
+# D. Keamanan
   ## a. Otentikasi dan Otorisasi
         Pengguna harus login untuk mengakses fungsi tertentu.
 
 
 
 
-## A. User Interface(UI)
+## A. Mockup Design User Interface(UI)
 ## a. Tampilan Registrasi
-Ditampilan Registrasi user diharuskan mengisi form data diri yang terdiri dari:
+Pada tampilan Registrasi user diharuskan mengisi form data diri yang terdiri dari:
 1. Nama Lengkap
 #### ![Nama Lengkap](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/nama%20lengkap.png)
 2. Alamat KTP
