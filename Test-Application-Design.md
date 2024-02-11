@@ -182,6 +182,50 @@ Jika pengguna tidak memiliki sisa hutang dan tagihan, maka akan diberikan tanda 
 #### ![Tanpa Tagihan](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/sisa%20hutang%20dan%20tagihan(tanpa%20tagihan).png)
 #### ![Dengan Tagihan](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/sisa%20hutang%20dan%20tagihan.png)
 
-## Screenflow Application
-Pengguna mengisi inputan form berupa:
-Nama, Alamat KTP, Alamat Domisili, Tempat Tanggal Lahir, Pendidikan Terakhir, Status Pernikahan, Nama Kantor, Alamat Kantor, Nomor Telepon Kantor, Jabatan, Lamanya Bekerja, Status Karyawan (Dropdown: Kontrak/Karyawan Tetap), Email, Nomor Telepon Pribadi, Upload Foto KTP, Kontak Darurat 1, Kontak Darurat 2.
+# A. Screenflow Application
+## a. Registrasi 
+   1. pengguna input:
+      a. Nama Lengkap
+      b. Alamat KTP
+      c. Alamat Domisili
+      d. Tempat Tanggal Lahir
+      e. Pendidikan Terakhir
+      f. Status Pernikahan
+      g. Nama Kantor
+      h. Alamat Kantor
+      i. Nomor Telepon Kantor
+      j. Jabatan
+      k. Lamanya Bekerja
+      l. Status Karyawan (Dropdown: Kontrak/Karyawan Tetap)
+      m. Email
+      n. Nomor Telepon Pribadi
+      o. Upload Foto KTP
+      p. Upload Foto Selfie
+      q. Kontak Darurat 1
+      r. Kontak Darurat 2
+### b. Proses:
+Validasi input dan simpan ke database.
+### c. Output:
+Pengguna terdaftar.
+
+## b. Login
+### 1. Input 
+Nomor telepon/email atau biometric.
+### 2. Proses 
+Verifikasi kredensial atau biometric.
+### 3. Output
+Arahkan ke dashboard jika berhasil.
+
+## c. Dashboard
+      1. Fitur:
+         a. Melihat sisa hutang dan tagihan perbulan.
+         b. Meminjam Uang.
+         c. Status Peminjaman(jika sedang diproses).
+         d. Riwayat transaksi.
+     2. Peminjaman:
+         a. Input:
+            Jumlah Pinjaman dan tenor.
+         b. Proses:
+            Validasi input dan proses pengajuan pinjaman.
+         c. Output:
+            Notifikasi hasil pengajuan pinjaman(Diterima/Ditolak).
