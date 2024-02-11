@@ -92,6 +92,7 @@
         4. Alat pemantauan seperti Sentry atau Crashlytics
 
 # C. Work Flow
+![Flowchart app](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/Flowchart.png)
   ## a. Registrasi Pengguna
      1. Pengguna mengisi formulir registrasi yang berisi:
          a. Nama Lengkap
@@ -131,7 +132,7 @@
 
 
 
-## A. Mockup Design User Interface(UI)
+# E. Mockup Design User Interface(UI)
 ## a. Tampilan Registrasi
 Pada tampilan Registrasi user diharuskan mengisi form data diri yang terdiri dari:
 1. Nama Lengkap
@@ -182,7 +183,7 @@ Jika pengguna tidak memiliki sisa hutang dan tagihan, maka akan diberikan tanda 
 #### ![Tanpa Tagihan](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/sisa%20hutang%20dan%20tagihan(tanpa%20tagihan).png)
 #### ![Dengan Tagihan](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/sisa%20hutang%20dan%20tagihan.png)
 
-# A. Screenflow Application
+# F. Screenflow Application
 ## a. Registrasi 
    1. pengguna input:
       a. Nama Lengkap
@@ -229,3 +230,5 @@ Arahkan ke dashboard jika berhasil.
             Validasi input dan proses pengajuan pinjaman.
          c. Output:
             Notifikasi hasil pengajuan pinjaman(Diterima/Ditolak).
+
+# G. 
