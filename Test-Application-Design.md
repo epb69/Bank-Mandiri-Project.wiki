@@ -283,3 +283,44 @@ sendNotification(userID: int, message: String): Response: Mengirim notifikasi ke
 ![Respon sukses](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/sukses%20respon.png)
 ### 2. Error Response
 ![Error respon](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/error%20respon.png)
+
+# I. Screen Behavior
+## Registrasi
+### 1. Nama lengkap
+![nama lengkap](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/isi%20nama%20lengkap.png)
+### 2. Alamat KTP
+![alamat ktp](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/isi%20alamat%20ktp.png)
+### 3. Alamat Domisili
+![Alamat domisili](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/isi%20alamat%20domisili.png)
+### 4. Tempat Tanggal Lahir
+![tempat tanggal lahir](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/isi%20tempat%20tanggal%20lahir.png)
+### 5. Pendidikan Terakhir
+![Pendidikan Terakhir](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/isi%20pendidikan%20terakhir.png)
+### 6. Status Pernikahan
+![Status Pernikahan](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/isi%20status%20pernikahan.png)
+### 7. Nama Kantor
+![nama kantor](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/isi%20nama%20kantor.png)
+### 8. Alamat Kantor
+![alamat kantor](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/isi%20alamat%20kantor.png)
+### 9. Nomor Telepon Kantor
+![nomor telepon](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/isi%20nomor%20telepon%20kantor.png)
+### 10. Jabatan
+![jabatan](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/isi%20jabatan.png)
+### 11. Lama Bekerja
+![lamanya bekerja](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/isi%20lamanya%20bekerja.png)
+### 12. Status Karyawan
+![status karyawan](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/isi%20status%20karyawan.png)
+### 13. Email
+![email](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/isi%20email.png)
+### 14. Nomor Telepon Pribadi
+![nomor telepon pribadi](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/isi%20nomor%20telepon%20pribadi.png)
+### 15. Upload Foto KTP
+![upload foto ktp](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/isi%20upload%20foto%20ktp.png)
+### 16. Upload Foto Selfie
+![upload foto selfie](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/isi%20foto%20selfie.png)
+### 17. Kontak Darurat 1
+![kontak darurat 1](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/isi%20kontak%20darurat%201.png)
+### 18. Kontak Darurat 2
+![kontak darurat 2](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/isi%20kontak%20darurat%202.png)
+### 19. Tombol Daftar
+![daftar](https://github.com/epb69/Technical-Test-Solution-Analyst-Bank-Mandiri/blob/main/wiki/lama%20bekerja.png)
